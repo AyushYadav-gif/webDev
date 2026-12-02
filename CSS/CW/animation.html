@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+    body{
+       background: linear-gradient(to bottom, #000000, #141414, #262626);
+       color: whitesmoke;
+
+    }
+div {
+  width: 250px;
+  height: 250px;
+  margin: 3%;
+  position: relative;
+ background: linear-gradient(#3f87a6, #ebf8e1);
+  animation-name: myAnimation;
+  animation-duration: 4s;
+  border-radius: 50%;
+  animation-iteration-count: infinite ;
+  offset-path: circle(140px at center);
+  offset-rotate: 0deg;
+  animation-timing-function: linear;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #dcd3d3;
+  font-family:fantasy;
+  font-size:20px ;
+}
+
+
+@keyframes myAnimation {
+  0%   {background: linear-gradient(salmon, #ebf8e1); offset-distance: 0%;}
+  25%  {background: linear-gradient(135deg, #0f2027, #203a43, #2c5364, #00b09b, #96c93d); offset-distance: 25%;}
+  50%  {background: linear-gradient(90deg, #1e3c72 0%, #2a5298 65%, #00b09b 85%, #96c93d 100%); offset-distance: 50%;}
+  75%  {background: linear-gradient(yellow, #ebf8e1); offset-distance: 75%;}
+  100% {background: linear-gradient(135deg, #ff512f, #dd2476, #6a0572); offset-distance: 100%;}
+}
+.second{
+    margin:3% ;
+  animation-delay: 0.5s;
+}
+
+
+</style>
+
+
+
+</head>
+<body>
+    <h1>CSS Animation</h1>
+
+<div>FIRST</div>
+<div class="second">SECOND</div>
+
+<p><b>Note:</b> When an animation is finished, it goes back to its original style.</p>
+    
+</body>
+</html>
